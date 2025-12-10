@@ -1,0 +1,11 @@
+bin/
+.class
+.classpath
+.project
+.settings/
+*.jar
+!lib/json-simple-1.1.1.jar
+data/
+.vscode/
+*.log
+.DS_Store
